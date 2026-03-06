@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.add-todo {
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#todoInput {
+    flex: 1;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#todoInput:focus {
+    border-color: #667eea;
+}
+
+#addBtn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+#addBtn:hover {
+    background: #5568d3;
+}
+
+#addBtn:active {
+    transform: scale(0.98);
+}
+
+#addBtn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.error-message {
+    display: none;
+    padding: 12px 20px;
+    margin: 0 20px;
+    background: #fee;
+    color: #c33;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.loading-message {
+    display: none;
+    padding: 20px;
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+}
+
+.loading-message.show {
+    display: block;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s;
+}
+
+.todo-item:hover {
+    background: #f9f9f9;
+}
+
+.todo-item:last-child {
+    border-bottom: none;
+}
+
+.todo-item.completed .todo-title {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.todo-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-right: 12px;
+    accent-color: #667eea;
+}
+
+.todo-title {
+    flex: 1;
+    font-size: 16px;
+    color: #333;
+    word-break: break-word;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 6px;
+    margin-left: 12px;
+}
+
+.edit-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.edit-btn:hover {
+    background: #5568d3;
+}
+
+.edit-btn:active {
+    transform: scale(0.95);
+}
+
+.save-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+    background: #2ed573;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.save-btn:hover {
+    background: #26b85f;
+}
+
+.save-btn:active {
+    transform: scale(0.95);
+}
+
+.cancel-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+    background: #999;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.cancel-btn:hover {
+    background: #777;
+}
+
+.cancel-btn:active {
+    transform: scale(0.95);
+}
+
+.delete-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+    background: #ff4757;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.delete-btn:hover {
+    background: #ee2f3f;
+}
+
+.delete-btn:active {
+    transform: scale(0.95);
+}
+
+.edit-input {
+    flex: 1;
+    padding: 6px 10px;
+    font-size: 16px;
+    border: 2px solid #667eea;
+    border-radius: 6px;
+    outline: none;
+    color: #333;
+}
+
+.empty-state {
+    padding: 40px 20px;
+    text-align: center;
+    color: #999;
+    font-size: 16px;
+}
